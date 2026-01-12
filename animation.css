@@ -1,0 +1,49 @@
+/* Define the Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply to Hero Text and Buttons */
+.hero-text h1, 
+.hero-text p, 
+.hero-btns {
+    opacity: 0; /* Start invisible */
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Add a delay so they appear one after another */
+.hero-text h1 { animation-delay: 0.2s; }
+.hero-text p { animation-delay: 0.5s; }
+.hero-btns { animation-delay: 0.8s; }
+
+
+
+/* Smooth Hover for Feature Cards */
+.feature-card {
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px); /* Lifts the card up */
+    border-color: var(--accent);  /* Changes border to Gold */
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1); /* Subtle gold glow */
+}
+
+/* Button "Pulse" Effect */
+.btn-primary {
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05); /* Slightly grows */
+    filter: brightness(1.2); /* Gets slightly brighter */
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+}
+
